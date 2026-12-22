@@ -86,3 +86,11 @@ Its generated projection is `.narada/db/cintamani-domain.sqlite`, which is inten
 The schema migrations, immutable admission generations, and manifest chain remain tracked. The four
 legacy v1 records are byte-preserved. See `packages/cintamani-domain/README.md` for admission,
 recovery, MCP-registration, ownership, and scientific-evidence boundaries.
+
+## License scope
+
+Earlier Apache-2.0 grants remain valid. New qualifying contributions are
+source-available under Policy B. It excludes Anthropic and prohibits direct
+or indirect submission of covered material to Anthropic services, including
+Claude and Claude Code. See [LICENSE](LICENSE) for the exact scope,
+exceptions, baseline and both sets of terms.

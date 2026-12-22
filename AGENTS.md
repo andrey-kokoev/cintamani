@@ -1,6 +1,6 @@
 # AGENTS.md — Cintamani
 
-pnpm monorepo (pnpm 10.9, Apache-2.0) for experiments derived from the VRC ledger
+pnpm monorepo (pnpm 10.9, see LICENSE for scope) for experiments derived from the VRC ledger
 in `src/ledger/`. Mixed Rust (cargo) and TypeScript (Astro/Cloudflare Worker)
 packages; all Rust packages are driven through pnpm script wrappers.
 

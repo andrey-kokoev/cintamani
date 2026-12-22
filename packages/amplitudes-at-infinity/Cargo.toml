@@ -2,7 +2,7 @@
 name = "cintamani-amplitudes-at-infinity"
 version = "0.1.0"
 edition = "2021"
-license = "Apache-2.0"
+license-file = "LICENSE"
 description = "Bounded exact rational planar-triangulation propagator experiment and reducer"
 
 [dependencies]

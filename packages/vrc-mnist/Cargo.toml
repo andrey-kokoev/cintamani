@@ -3,7 +3,7 @@ name = "cintamani"
 version = "0.1.0"
 edition = "2024"
 description = "Falsification harness for recurrent volumetric photonic computing"
-license = "Apache-2.0"
+license-file = "LICENSE"
 
 [dependencies]
 anyhow = "1"
